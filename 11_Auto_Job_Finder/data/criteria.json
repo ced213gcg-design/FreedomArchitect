@@ -1,4 +1,25 @@
 {
+  "employment_mode": "REMOTE_ONLY",
+  "remote_required": true,
+  "remote_markers": [
+    "remote",
+    "fully remote",
+    "100% remote",
+    "work from home",
+    "work-from-home",
+    "telecommute",
+    "distributed"
+  ],
+  "remote_disqualifiers": [
+    "hybrid",
+    "on-site",
+    "onsite",
+    "in-office",
+    "in office",
+    "relocation required",
+    "travel required",
+    "must report to"
+  ],
   "target_keywords": [
     "cybersecurity",
     "soc",
@@ -11,7 +32,13 @@
     "nmap",
     "linux",
     "siem",
-    "security operations"
+    "security operations",
+    "vulnerability",
+    "information security",
+    "security engineer",
+    "cybersecurity apprentice",
+    "cybersecurity apprenticeship",
+    "security operations analyst"
   ],
   "negative_keywords": [
     "senior director",
@@ -23,16 +50,16 @@
     "unrelated"
   ],
   "preferred_locations": [
-    "remote",
-    "austin",
-    "texas"
+    "remote"
   ],
   "weights": {
     "target_keyword": 8,
     "preferred_location": 3,
-    "remote_bonus": 5,
+    "remote_bonus": 20,
     "entry_bonus": 4,
-    "negative_penalty": -10
+    "negative_penalty": -10,
+    "remote_unverified_penalty": -100,
+    "remote_fail_penalty": -1000
   },
   "entry_keywords": [
     "entry",
@@ -40,6 +67,9 @@
     "associate",
     "analyst",
     "level 1",
-    "tier 1"
+    "tier 1",
+    "apprentice",
+    "apprenticeship",
+    "trainee"
   ]
 }
