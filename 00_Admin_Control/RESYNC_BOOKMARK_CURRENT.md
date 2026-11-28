@@ -1,7 +1,7 @@
 # UNC RESYNC BOOKMARK — CURRENT
 
 **Date:** 2026-11-28  
-**State:** DRAFT / REVIEW HOLD  
+**State:** CURRENT SYNC SEED  
 **Authority:** Human Command  
 **Purpose:** One entry point for future UNC / CCC resynchronization before any material execution.
 
@@ -22,13 +22,19 @@ When this phrase is used, load and reconcile the files below before material wor
 7. `00_Admin_Control/CCC_Hard_Sync/2026-11-28_UNC_TOOL_FABRIC_RESYNC_DRAFT.md`
 8. `00_Admin_Control/CCC_Hard_Sync/2026-11-28_FILING_CABINET_PLACEMENT_MAP.md`
 9. `00_Admin_Control/CCC_Hard_Sync/tool_fabric_registry_2026-11-28.json`
+10. `00_Admin_Control/CCC_Hard_Sync/2026-11-28_MASTER_TIMELINE_AND_THREAD_LEDGER.md`
+11. `00_Admin_Control/CCC_Hard_Sync/2026-11-28_THREE_TIER_FILING_STANDARD.md`
+12. `00_Admin_Control/CCC_Hard_Sync/2026-11-28_REVENUE_FIRST_ZERO_SPEND_POLICY.md`
+13. `00_Admin_Control/CCC_Hard_Sync/thread_index_2026-11-28.json`
 
 ## Human Command hard constraints currently active
 
 - Family-first / sovereignty-first economic design.
 - Employment lane is **100% remote / home-based from the start**.
 - Hybrid, onsite, relocation-required, campus-attendance-required, and regular-travel roles are disqualified unless Human Command changes the rule.
+- **Creating received/reconciled revenue is the number-one operational task.**
 - Paid-now opportunities and employer-/veteran-/workforce-funded certifications receive priority.
+- Until received/reconciled revenue exists, discretionary new tool/subscription spend defaults to **$0**; use current-owned access, free/open-source, school, veteran, WIOA/workforce, employer-funded, grant/scholarship, free-credit, legitimate-trial, or self-hosted alternatives before deferring.
 - GitHub and public portfolio claims remain evidence-bound.
 - Logged interests remain logged interests until Human Command explicitly authorizes installation, promotion, account creation, execution, or Canon change.
 - Bug bounty work remains restricted to owned lab systems or explicitly authorized program scope.
@@ -105,8 +111,38 @@ Normalized references for research/routing:
 
 Normalization does not overwrite the original Human Command wording.
 
-## Stop condition for this resync
+## Three-tier lineage model
 
-This bookmark and its companion files are a **review package**. They may be logged on a branch/PR, but no Canon promotion, live account creation, tool installation, credential change, production publication, or lab deployment occurs from this package alone.
+All work is interpreted through:
 
-Human Command reviews for omissions before promotion.
+`DNA → LIFE → BRAIN`
+
+- **DNA / Genetic Build:** Human Command doctrine, experience, mission, 3-6-9, 13D, MIF-3, MIT/game theory, harmonic balance, sovereignty/economic purpose.
+- **LIFE / Operational Organs:** labs, Jarvis, Lil Ced, employment/certification engines, Revenue Fabric, bug-bounty lane, Tool Fabric, Merlin, automations, media systems.
+- **BRAIN / Current Living State:** current authority, current evidence, current revenue mission, current tool access, current blockers/workarounds, current next true move.
+
+See the master timeline and three-tier filing standard for full mapping.
+
+## Cross-tab synchronization rule
+
+GitHub `main` plus this bookmark is the durable synchronization source for future UNC/CCC work.
+
+Past chat tabs cannot be retroactively rewritten by a repository commit. Any active/new tab should begin material work by loading `UNC RESYNC CURRENT` so it inherits the same current criteria, tools, priorities, and truth boundaries.
+
+## Current global priority
+
+`P1 = CREATE RECEIVED / RECONCILED REVENUE`
+
+The revenue-first policy governs scheduling. Lower-priority builds proceed when they directly support P1, can advance at zero cost without displacing P1, or Human Command explicitly reprioritizes.
+
+## Spend rule
+
+Until realized revenue exists:
+
+`DISCRETIONARY NEW SPEND = $0`
+
+"Workaround" means a legitimate no-cost or funded path, never piracy, license bypass, paywall circumvention, stolen credentials, falsified eligibility, or authentication evasion.
+
+## Current sync state
+
+This bookmark is the active sync seed. Logged interests remain non-executing unless Human Command explicitly authorizes installation/use/promotion. Lab deployment and other machine states still require current machine evidence.
