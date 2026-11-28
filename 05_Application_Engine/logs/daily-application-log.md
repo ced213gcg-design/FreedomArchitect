@@ -159,3 +159,20 @@ Date: 2026-11-28
 2. Automation resumes after saved browser profile exists.
 3. Continue ATS via direct careers email response and/or authenticated Indeed profile.
 4. Do not promote either opportunity to SUBMITTED unless employer/program receipt confirms submission.
+
+
+## ATS SUBMISSION VERIFICATION — 2026-11-28
+
+### American Technology Services — Associate Cybersecurity Analyst
+- Work mode: Remote
+- Employment: Paid
+- Development support: ATS advertises structured technical training / professional skills development and tuition reimbursement
+- Indeed application: **SUBMITTED**
+- Employer confirmation: **RECEIVED**
+- Indeed confirmation email ID: `1a2241f42e41376f`
+- ATS employer confirmation email ID: `1a2241f4be929c79`
+- Indeed confirmation states the following were sent: Application + Resume
+- ATS confirmation states: application received for `Copy of Associate Cybersecurity Analyst`
+- Previous state `DIRECT_APPLICATION_EMAIL_SENT / PORTAL_NOT_SUBMITTED` is superseded by verified submission evidence
+- Current state: `SUBMITTED -> EMPLOYER_RECEIVED -> REVIEW_PENDING`
+- Revenue truth: no interview, offer, or revenue claimed
