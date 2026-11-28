@@ -215,3 +215,126 @@ Date: 2026-11-28
 2. Catalyte — remote-only deployment confirmation pending before applicant screening
 3. Blu Omega — live remote lead; application blocked by third-party platform gate and supported-tool gaps
 4. Continue searching for a second live remote-paid role with explicit certification/tuition reimbursement that can be submitted truthfully without paid access
+
+
+## REMOTE-ONLY MULTI-LANE EXECUTION — 2026-11-28
+
+### Remote Work Bot
+- Existing automation reused; no duplicate bot created.
+- Title updated: `Remote Paid Work Watch`
+- Scope expanded beyond pure cyber to:
+  - SOC / Cybersecurity
+  - GRC / Compliance
+  - IAM where evidence fits
+  - IT / Service Desk / Technical Support
+  - AI security / AI training / domain-expert contract work
+  - Technical operations / operations coordinator
+  - Remote assistant/operator
+  - Training / course coordinator
+  - Remote semiconductor/electronics/manufacturing support when truly home-based
+  - Paid apprenticeship / funded certification
+- Hard gates: 100% remote-from-day-one, zero discretionary spend, no regular travel, no invented credentials/experience, primary-source verification, receipt required for SUBMITTED.
+
+### The Squires Group — Compliance Analyst - Junior — Job 2026-13335
+- Primary source: employer iCIMS
+- Work mode: **FULLY REMOTE**
+- Level: Junior / entry
+- Pay: W2 starts at $38/hour
+- Core: NIST 800-53/RMF, FISMA, FedRAMP, STIG/CIS, vulnerability management, log analysis, AWS/Windows/Linux, technical documentation
+- Certifications: Security+/ISC2 CC/Network+/ITIL are PLUS, not mandatory
+- Federal condition: U.S. citizenship + Public Trust process
+- Alternate-route application executed by direct recruiting email
+- Sent to: `julie@squiresgroup.com`
+- Gmail receipt: `1a22441183e7570d`
+- Resume attached: `Cedrick_Green_SOC_Cybersecurity_Analyst_ATS_CVViZ_2026_v2.docx`
+- State: `DIRECT_APPLICATION_SENT / PORTAL_RECEIPT_NOT_YET_RECEIVED`
+- Human gate if portal later requires it: account/password, personal background/clearance attestations.
+
+### 360training — Course Coordinator (Remote-TX)
+- Remote states include Texas
+- Full-time
+- Work: curriculum/content coordination, quality assurance, version control, certification/regulatory content, writers/SME coordination
+- Requirements: bachelor's in related field OR equivalent experience; 2+ years curriculum/content/educational-program work
+- Alternate-route application executed to official careers mailbox: `jobs@360training.com`
+- Gmail receipt: `1a22441234dc7d02`
+- Current technical/cyber resume attached
+- State: `DIRECT_APPLICATION_SENT / FIT_REVIEW_PENDING`
+- Truth note: equivalent-experience fit is being presented; no completed bachelor's degree claimed.
+
+### UnderDefense — SOC Analyst L1
+- Current employer page lists `Remote/Office`, so strict 100% remote status is not yet proven.
+- Remote-only eligibility inquiry executed before application.
+- Sent to official recruiting mailbox: `job@underdefense.com`
+- Gmail receipt: `1a2244129d5fedae`
+- Asked whether role can be performed 100% remotely from Texas and whether listed certifications are mandatory vs preferred.
+- State: `REMOTE_CONSTRAINT_VERIFY / RECRUITER_RESPONSE_PENDING`
+
+### Alignerr — AI / Emerging Tech Security Analyst
+- Official live role verified.
+- 100% remote / flexible contract.
+- Pay: $40–$60/hour.
+- Commitment: 10–40 hours/week.
+- Security background accepted; formal AI research background not required.
+- Application automation reached platform authentication gate.
+- Required Human action: accept Alignerr terms + authenticate using Google or LinkedIn OAuth.
+- Secure setup created for continuation.
+- State: `HIGH_FIT / AUTH_GATE / NOT_SUBMITTED`
+
+### rustLabs — AI Security Expert / AI Security Engineer Lane
+- Official remote expert platform verified.
+- Remote paid expert work; platform states typical range $20–$100+/hour depending on field/depth.
+- AI security task lane: build/test LLM/RAG systems with realistic security flaws and fixed versions.
+- Application fields completed:
+  - identity/contact
+  - Austin, Texas
+  - University of Phoenix
+  - student / early-career
+  - LinkedIn
+  - AI security field
+- Remaining gate: mandatory resume file upload.
+- No CAPTCHA/MFA/tax/payment gate encountered before upload.
+- State: `FORM_COMPLETE_EXCEPT_RESUME / HUMAN_FILE_UPLOAD_GATE`
+
+### Velera — IT Support Analyst I — Req 9801
+- Official Workday role live.
+- Work mode: Remote-USA / remote-first.
+- Full-time.
+- Shift: Mon/Tues/Thurs/Fri 7 AM–6 PM EST.
+- Pay: $19.18–$28.75/hour; typical hiring range min-to-mid.
+- Certification: HDI/A+/Network+ preferred; HDI required within 1 year after hire, not before hire.
+- Benefit: tuition reimbursement.
+- Application automation reached Workday account creation/email-verification gate before application data could be entered.
+- Secure setup created for continuation.
+- State: `HIGH_FIT / ACCOUNT_AUTH_GATE / NOT_SUBMITTED`
+
+### Maximus — Training Coordinator (Limited Service, Remote) — Job 44632
+- Official role live.
+- Fully remote.
+- Temporary / limited service; contingent on contract award.
+- Pay observed: $17.83–$26.82/hour.
+- Work: virtual training support, attendance, technical troubleshooting, system access/navigation, Microsoft Teams.
+- Federal background check required.
+- Application reached mandatory account/password + personal-information gate.
+- Additional Human-only data needed in portal: home address/ZIP and exact home internet speed if demanded.
+- Secure setup created for continuation.
+- State: `FIT / ACCOUNT_AND_PERSONAL_DATA_GATE / NOT_SUBMITTED`
+
+### Current Hard Disqualifications / Holds from this pass
+- STN Data Center SOC Analyst L1 — current certification mandatory; none currently held.
+- Berkeley Research Group Cybersecurity Analyst — experience + occasional travel conflict.
+- Avertium CyberSecurity Analyst — 2–4 years AD / degree-or-experience requirements not currently evidenced.
+- Vibrant IAM Analyst I — 2+ years IAM + cloud IAM tool requirements not evidenced.
+- HUMAN Security Cyber Security Analyst — PST domicile/time-zone requirement conflicts with current Central location.
+- SouthState Security Posture Analyst I — employer page says filled.
+- KnowBe4 Cloud Security Analyst — employer page says closed.
+- Binary Defense Tier 1 SOC Analyst — prior requisition no longer active; keep employer watch because company offers U.S.-remote work and certification/training reimbursement.
+- Ai4 Operations Coordinator — remote but event travel mandatory; fails remote/no-travel gate.
+- ThreatSpike IT Support Analyst — remote and cert-supportive, but hard AD/Entra/M365/Exchange/Intune/ticketing/RMM tool requirements are not currently evidenced.
+- Radiology Partners IT Support Analyst — remote but hard Okta/AD/Entra/ServiceNow/IAM experience not currently evidenced.
+
+### Immediate Human Gates
+1. Alignerr: complete OAuth sign-in / accept terms, then save authenticated setup.
+2. Velera: create/sign in to Workday account and verify email, then save.
+3. Maximus: create/sign in to candidate account; enter private address/ZIP and any exact internet-speed result if requested, then save.
+4. rustLabs: upload current cybersecurity resume and click Submit.
+5. Catalyte: do not spend ~2 hours on screening until recruiter confirms remote-only deployment eligibility.
