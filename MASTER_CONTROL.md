@@ -123,6 +123,51 @@ Target-state evidence and a receipt are required.
 
 ---
 
+## GLOBAL PRIORITY — REVENUE FIRST
+
+Creating **received/reconciled revenue** is the number-one operational task.
+
+Priority order:
+
+```text
+P0  Human Command / family / legal & security boundaries
+P1  Received revenue
+P2  Employment conversion support
+P3  Bug-bounty preparation
+P4  CCC product revenue
+P5  Lab / Merlin / tooling expansion
+P6  Media / creative / longer-horizon builds
+```
+
+Until received/reconciled revenue exists:
+
+`DISCRETIONARY NEW SPEND = $0`
+
+For paid dependencies, route through:
+`existing access → free official tier → open source → school → veteran benefit → WIOA/workforce → employer sponsorship → grant/scholarship → free credits → legitimate trial → self-hosted alternative → defer`
+
+Do not treat piracy, license bypass, paywall circumvention, stolen credentials, falsified eligibility, trial abuse, or authentication evasion as a workaround.
+
+---
+
+## THREE-TIER LINEAGE
+
+All work is indexed as:
+
+`DNA → LIFE → BRAIN`
+
+- DNA = Human Command origin, doctrine, experience, 3-6-9, 13D, MIF-3, MIT/game theory, harmonic balance, family/economic mission.
+- LIFE = operating organs: labs, agents, employment, certification, revenue, bug bounty, Tool Fabric, Merlin, media, automations.
+- BRAIN = current synchronized state, evidence, authority, priority, blockers/workarounds, and next true move.
+
+Master lineage:
+`00_Admin_Control/CCC_Hard_Sync/2026-11-28_MASTER_TIMELINE_AND_THREAD_LEDGER.md`
+
+Machine thread index:
+`00_Admin_Control/CCC_Hard_Sync/thread_index_2026-11-28.json`
+
+---
+
 ## REMOTE EMPLOYMENT HARD GATE
 
 Employment and paid-training work is:
@@ -244,6 +289,16 @@ Only release if:
 - formatted properly
 - evidence/status aligned
 - rights/privacy checked where relevant
+
+---
+
+## CROSS-TAB SYNC
+
+The durable sync source is GitHub `main` + `00_Admin_Control/RESYNC_BOOKMARK_CURRENT.md`.
+
+Any new/active UNC tab should load `UNC RESYNC CURRENT` before material execution.
+
+Past chat tabs are not retroactively editable; the bookmark is the common forward synchronization mechanism.
 
 ---
 
