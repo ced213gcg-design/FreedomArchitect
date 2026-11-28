@@ -1,0 +1,91 @@
+{
+  "schema": "ccc.bug_bounty.tool_registry.v1",
+  "snapshot_date": "2026-11-28",
+  "authorization_rule": "Use only on owned lab systems or assets explicitly in scope under a current bug bounty / vulnerability disclosure policy.",
+  "tools": [
+    {
+      "name": "Sherlock",
+      "version": "0.16.2",
+      "repo": "sherlock-project/sherlock",
+      "class": "OSINT",
+      "default": "ALLOW_WITH_SCOPE"
+    },
+    {
+      "name": "Nmap",
+      "version": "7.993",
+      "source": "https://nmap.org/download",
+      "class": "DISCOVERY",
+      "default": "SCOPE_DEPENDENT"
+    },
+    {
+      "name": "THC Hydra",
+      "version": "9.7 tagged stable",
+      "repo": "vanhauser-thc/thc-hydra",
+      "class": "CREDENTIAL_TESTING",
+      "default": "EXPLICIT_AUTH_REQUIRED"
+    },
+    {
+      "name": "sqlmap",
+      "version": "1.10",
+      "repo": "sqlmapproject/sqlmap",
+      "class": "ACTIVE_WEB_TESTING",
+      "default": "SCOPE_DEPENDENT"
+    },
+    {
+      "name": "Zphisher",
+      "version": "rolling",
+      "repo": "htr-tech/zphisher",
+      "class": "SOCIAL_ENGINEERING",
+      "default": "DISABLED_UNLESS_EXPLICIT"
+    },
+    {
+      "name": "Seeker",
+      "version": "rolling",
+      "repo": "thewhiteh4t/seeker",
+      "class": "GEOLOCATION_SOCIAL_ENGINEERING",
+      "default": "DISABLED_UNLESS_EXPLICIT"
+    },
+    {
+      "name": "RouterSploit",
+      "version": "3.4.0",
+      "repo": "threat9/routersploit",
+      "class": "EMBEDDED_EXPLOITATION",
+      "default": "LAB_OR_EXPLICIT_SCOPE"
+    },
+    {
+      "name": "Metasploit Framework",
+      "version": "rolling",
+      "repo": "rapid7/metasploit-framework",
+      "class": "EXPLOITATION",
+      "default": "LAB_OR_EXPLICIT_SCOPE"
+    },
+    {
+      "name": "Nuclei",
+      "version": "3.11.1",
+      "repo": "projectdiscovery/nuclei",
+      "class": "TEMPLATE_SCANNER",
+      "default": "SCOPE_DEPENDENT"
+    },
+    {
+      "name": "Subfinder",
+      "version": "2.16.0",
+      "repo": "projectdiscovery/subfinder",
+      "class": "PASSIVE_RECON",
+      "default": "PREFERRED"
+    },
+    {
+      "name": "httpx",
+      "version": "1.12.0",
+      "repo": "projectdiscovery/httpx",
+      "class": "HTTP_PROBING",
+      "default": "PREFERRED"
+    },
+    {
+      "name": "ffuf",
+      "version": "2.3.0",
+      "repo": "ffuf/ffuf",
+      "class": "CONTENT_DISCOVERY",
+      "default": "SCOPE_DEPENDENT"
+    }
+  ]
+}
