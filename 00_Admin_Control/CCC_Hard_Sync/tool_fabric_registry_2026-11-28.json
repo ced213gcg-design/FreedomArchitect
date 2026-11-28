@@ -1,0 +1,114 @@
+{
+  "schema": "unc.ccc.tool_fabric_registry.v1",
+  "snapshot_date": "2026-11-28",
+  "state": "DRAFT_REVIEW_HOLD",
+  "human_command_source_words": [
+    "Napkin AI",
+    "Gamma AI",
+    "Elven labs",
+    "Perplexity AI",
+    "Udio",
+    "Consencus",
+    "ideagram",
+    "Tome",
+    "Suno",
+    "NotebookLM"
+  ],
+  "normalizations": {
+    "Elven labs": "ElevenLabs",
+    "Consencus": "Consensus",
+    "ideagram": "Ideogram",
+    "NotebookLM": "Gemini Notebook / NotebookLM lineage"
+  },
+  "tools": [
+    {
+      "name": "Napkin AI",
+      "role": "visual_diagrams_and_presentations",
+      "status": "RESEARCHED_CANDIDATE",
+      "integration": "browser/manual",
+      "official": "https://www.napkin.ai/",
+      "notes": "Text-to-visuals; PNG/PDF exports; paid tiers add PPT/SVG."
+    },
+    {
+      "name": "Gamma",
+      "role": "presentations_documents_webpages",
+      "status": "RESEARCHED_CANDIDATE",
+      "integration": "browser/manual",
+      "official": "https://gamma.app/",
+      "notes": "Agent plus Generate/Paste/Import; research mode supported."
+    },
+    {
+      "name": "ElevenLabs",
+      "role": "tts_voice_narration",
+      "status": "RESEARCHED_CANDIDATE",
+      "integration": "hosted_MCP_available_not_connected",
+      "official": "https://elevenlabs.io/",
+      "notes": "Voice/TTS; rights/consent required for identity use."
+    },
+    {
+      "name": "Perplexity",
+      "role": "current_source_research",
+      "status": "EXISTING_ARCHITECTURE_ROLE_RESEARCHED_FOR_EXPANSION",
+      "integration": "browser/API candidate",
+      "official": "https://www.perplexity.ai/",
+      "notes": "Current research, multiagent/computer/monitoring capabilities; source validation still required."
+    },
+    {
+      "name": "Udio",
+      "role": "music_ideation",
+      "status": "RESEARCHED_SECONDARY_CANDIDATE",
+      "integration": "browser/manual",
+      "official": "https://www.udio.com/",
+      "notes": "Current product supports creation; official help states audio/video/stem downloads disabled during transition."
+    },
+    {
+      "name": "Consensus",
+      "role": "peer_reviewed_research",
+      "status": "RESEARCHED_CANDIDATE",
+      "integration": "browser/manual",
+      "official": "https://consensus.app/",
+      "notes": "400M+ peer-reviewed papers; deep review capability."
+    },
+    {
+      "name": "Ideogram",
+      "role": "image_and_typography_generation",
+      "status": "RESEARCHED_CANDIDATE",
+      "integration": "browser/API/open_weights_candidate",
+      "official": "https://ideogram.ai/",
+      "notes": "Ideogram 4.0 announced open weights and API/commercial licensing."
+    },
+    {
+      "name": "Tome",
+      "role": "historical_presentation_interest",
+      "status": "LOGGED_INTEREST_CURRENT_PRODUCT_UNAVAILABLE",
+      "integration": "none",
+      "official": "https://tome.app/",
+      "notes": "Original tome.app currently unavailable; do not silently substitute unrelated lookalike services."
+    },
+    {
+      "name": "Suno",
+      "role": "music_sound_visual_creative",
+      "status": "RESEARCHED_HIGH_VALUE_CANDIDATE",
+      "integration": "official_MCP_available_not_connected",
+      "official": "https://suno.com/",
+      "notes": "v6, Studio 2.0, Visuals, MCP beta; rights/plan check before commercial release."
+    },
+    {
+      "name": "Gemini Notebook / NotebookLM",
+      "role": "source_grounded_study_and_synthesis",
+      "status": "RESEARCHED_HIGH_VALUE_CANDIDATE",
+      "integration": "Google browser/account workflow",
+      "official": "https://notebooklm.google.com/",
+      "notes": "Source-grounded chat, reports, mind maps, audio/video overviews, flashcards, slide decks, infographics."
+    }
+  ],
+  "connector_snapshot": {
+    "chatgpt_plugin_directory_checked": true,
+    "direct_plugins_found_for_listed_services": [],
+    "already_connected_related": [
+      "Runway"
+    ],
+    "notes": "Suno and ElevenLabs advertise MCP capability externally, but no direct installable ChatGPT plugin was found in the current plugin directory search."
+  },
+  "promotion_rule": "No external tool becomes Canon, memory authority, evidence authority, or production dependency until Human Command approves and a bounded test/receipt exists."
+}
