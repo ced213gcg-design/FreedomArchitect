@@ -1,0 +1,213 @@
+{
+  "schema": "unc.ccc.thread_index.v1",
+  "snapshot_date": "2026-11-28",
+  "primary_mission": "CREATE_RECEIVED_RECONCILED_REVENUE",
+  "zero_spend_until_revenue": true,
+  "remote_employment_required": true,
+  "resync_command": "UNC RESYNC CURRENT",
+  "tiers": {
+    "1": "DNA_GENETIC_BUILD",
+    "2": "LIFE_OPERATIONAL_ORGANS",
+    "3": "BRAIN_CURRENT_STATE"
+  },
+  "threads": [
+    {
+      "id": "T001",
+      "name": "Human Command / OG CCC Brain",
+      "tier": [
+        1,
+        3
+      ],
+      "state": "ACTIVE_CONTROL",
+      "priority": "P0"
+    },
+    {
+      "id": "T002",
+      "name": "Red / Blue Cybersecurity Lab",
+      "tier": [
+        1,
+        2
+      ],
+      "state": "EVIDENCE_PRESERVED_CURRENT_RUNTIME_UNKNOWN",
+      "priority": "P5"
+    },
+    {
+      "id": "T003",
+      "name": "Dell / Proxmox",
+      "tier": [
+        2
+      ],
+      "state": "PAUSED_NEEDS_FRESH_MACHINE_EVIDENCE",
+      "priority": "P5"
+    },
+    {
+      "id": "T004",
+      "name": "Remote Employment",
+      "tier": [
+        2,
+        3
+      ],
+      "state": "ACTIVE",
+      "priority": "P1"
+    },
+    {
+      "id": "T005",
+      "name": "Paid Certification / Apprenticeship",
+      "tier": [
+        2,
+        3
+      ],
+      "state": "ACTIVE",
+      "priority": "P1A"
+    },
+    {
+      "id": "T006",
+      "name": "Revenue Fabric / CCC-CSH-001",
+      "tier": [
+        2
+      ],
+      "state": "SANDBOX_DESIGN",
+      "priority": "P4"
+    },
+    {
+      "id": "T007",
+      "name": "Bug Bounty",
+      "tier": [
+        2
+      ],
+      "state": "LOGGED_INTEREST_CANDIDATE",
+      "priority": "P3"
+    },
+    {
+      "id": "T008",
+      "name": "Jarvis / AI Orchestration",
+      "tier": [
+        1,
+        2,
+        3
+      ],
+      "state": "ACTIVE_ARCHITECTURE",
+      "priority": "P2_SUPPORT"
+    },
+    {
+      "id": "T009",
+      "name": "Lil Ced",
+      "tier": [
+        2
+      ],
+      "state": "ADOPTED_ALPHA_DESIGN_NOT_PROVEN_RUNNING",
+      "priority": "P5"
+    },
+    {
+      "id": "T010",
+      "name": "MIF-3",
+      "tier": [
+        1,
+        3
+      ],
+      "state": "ACTIVE_GOVERNING_METHOD",
+      "priority": "P0"
+    },
+    {
+      "id": "T011",
+      "name": "MIT Blockchain / Game Theory / Finance",
+      "tier": [
+        1,
+        2
+      ],
+      "state": "ACTIVE_ANALYSIS_LAYER",
+      "priority": "P2_SUPPORT"
+    },
+    {
+      "id": "T012",
+      "name": "Freedom Architect / Family Wealth",
+      "tier": [
+        1,
+        2,
+        3
+      ],
+      "state": "ACTIVE_DESIGN",
+      "priority": "P1_OUTCOME"
+    },
+    {
+      "id": "T013",
+      "name": "AI MONEY MAN / Media",
+      "tier": [
+        2
+      ],
+      "state": "STAGED_NO_AUTONOMOUS_PUBLISH",
+      "priority": "P6"
+    },
+    {
+      "id": "T014",
+      "name": "Creative / Research Tool Fabric",
+      "tier": [
+        2
+      ],
+      "state": "STAGED_ZERO_SPEND",
+      "priority": "P2_SUPPORT"
+    },
+    {
+      "id": "T015",
+      "name": "Merlin / Cardputer ADV",
+      "tier": [
+        2
+      ],
+      "state": "HARDWARE_PRESENT_FIRMWARE_RECOVERY_PENDING",
+      "priority": "P5"
+    },
+    {
+      "id": "T016",
+      "name": "University / Education / Transfer",
+      "tier": [
+        1,
+        2
+      ],
+      "state": "ACTIVE",
+      "priority": "P2"
+    },
+    {
+      "id": "T017",
+      "name": "GitHub / Portfolio / Proof",
+      "tier": [
+        2,
+        3
+      ],
+      "state": "ACTIVE",
+      "priority": "P2"
+    },
+    {
+      "id": "T018",
+      "name": "Automations / Watchers",
+      "tier": [
+        2,
+        3
+      ],
+      "state": "ACTIVE",
+      "priority": "P2_SUPPORT"
+    }
+  ],
+  "global_priority": [
+    "P0_HUMAN_COMMAND_FAMILY_LEGAL_SECURITY",
+    "P1_RECEIVED_REVENUE",
+    "P2_EMPLOYMENT_CONVERSION_SUPPORT",
+    "P3_BUG_BOUNTY_PREPARATION",
+    "P4_CCC_PRODUCT_REVENUE",
+    "P5_LAB_MERLIN_TOOLING",
+    "P6_MEDIA_CREATIVE_LONG_HORIZON"
+  ],
+  "zero_cost_route_order": [
+    "EXISTING_OWNED_ACCESS",
+    "FREE_OFFICIAL_TIER",
+    "OPEN_SOURCE_EQUIVALENT",
+    "UNIVERSITY_ACCESS",
+    "VETERAN_BENEFIT",
+    "WIOA_WORKFORCE_FUNDING",
+    "EMPLOYER_SPONSORSHIP",
+    "SCHOLARSHIP_GRANT",
+    "FREE_OFFICIAL_CREDITS",
+    "LEGITIMATE_TRIAL",
+    "SELF_HOSTED_EQUIVALENT",
+    "DEFER"
+  ]
+}
