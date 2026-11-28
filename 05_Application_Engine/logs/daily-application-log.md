@@ -118,3 +118,44 @@ Platform: LinkedIn
 Action: Recruiter message + follow-up generated
 
 2026-04-02 10:45:13.179256 | Unknown | Cyber Security Analyst (Rif. 2025-127)
+
+## REMOTE PAID CERTIFICATION / EMPLOYMENT ENTRY
+Date: 2026-11-28
+
+### American Technology Services (ATS)
+- Role: Associate Cybersecurity Analyst
+- Work mode: Remote
+- Paid employment: Yes
+- Development benefit: ATS careers materials advertise structured technical training / professional skills development and tuition reimbursement
+- Portal route: Indeed Easy Apply
+- Portal state: EXTERNAL_GATE — Indeed sign-in + human reCAPTCHA required
+- Workaround route executed: Direct ATS careers email
+- Direct destination: careers@networkats.com
+- Resume attached: Cedrick_Green_SOC_Cybersecurity_Analyst_ATS_CVViZ_2026_v2.docx
+- Gmail receipt: message 1a223d14275afdff
+- State: DIRECT_APPLICATION_EMAIL_SENT / PORTAL_NOT_SUBMITTED
+- Remote constraint explicitly stated: Yes
+- Certifications currently held: None claimed
+
+### Catalyte Cybersecurity Apprenticeship
+- Development: 12 weeks, 100% online
+- Program cost: Free
+- Paid during development: Weekly stipend confirmed by Catalyte public program page
+- Credential: Google Cybersecurity Certificate upon successful development-phase completion
+- Deployment: 12 months; remote vs office varies by client
+- Remote-only rule: Cedrick will accept fully remote deployment only
+- Application state: EXTERNAL_GATE — account password/terms + applicant screening required
+- Registration fields entered: Preferred name + email
+- Remote-only/stipend confirmation inquiry sent: talentstream@catalyte.io
+- Gmail receipt: message 1a223c9082097f88
+- State: QUALIFIED_DEVELOPMENT / REMOTE_DEPLOYMENT_VERIFY / HUMAN_SCREENING_GATE
+
+### Disqualified
+- Graduate America cybersecurity apprenticeship: ON HOLD / not accepting apprentices; remote and zero-cost status not fully verified
+- Transmosis: 100% remote and paid OJT, but private-pay tuition ($14,000 full program) conflicts with ZERO-SPEND policy
+
+### Next true actions
+1. Human Command completes Catalyte account password/terms and personally takes screening.
+2. Automation resumes after saved browser profile exists.
+3. Continue ATS via direct careers email response and/or authenticated Indeed profile.
+4. Do not promote either opportunity to SUBMITTED unless employer/program receipt confirms submission.
