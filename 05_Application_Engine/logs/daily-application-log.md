@@ -176,3 +176,42 @@ Date: 2026-11-28
 - Previous state `DIRECT_APPLICATION_EMAIL_SENT / PORTAL_NOT_SUBMITTED` is superseded by verified submission evidence
 - Current state: `SUBMITTED -> EMPLOYER_RECEIVED -> REVIEW_PENDING`
 - Revenue truth: no interview, offer, or revenue claimed
+
+
+## CONTINUATION EXECUTION — 2026-11-28
+
+### Catalyte Cybersecurity Apprenticeship
+- Email account verification: **COMPLETED**
+- Verification email ID: `1a22421932098c8b`
+- Development phase: 12 weeks, 100% online, free, weekly stipend, Google Cybersecurity Certificate
+- Deployment phase: 12 months; Catalyte states some deployments are remote and some require local office attendance
+- Human Command hard gate: 100% remote/home-based from start through paid deployment
+- Current state: `EMAIL_VERIFIED / LOGIN_REQUIRED / REMOTE_DEPLOYMENT_NOT_YET_CONFIRMED`
+- Action: do not ask Human Command to spend ~2 hours on screening until Catalyte confirms remote-only deployment consideration
+- Outstanding route: wait for response to remote-only/stipend inquiry sent to `talentstream@catalyte.io`
+
+### KnowBe4 — Cloud Security Analyst (Remote)
+- Employer benefit researched: tuition reimbursement, certification reimbursement, certification completion bonuses
+- Official job ID checked: `8290433002`
+- Live-state verification: **CLOSED / NO LONGER OPEN**
+- Application state: `DISQUALIFIED_CLOSED`
+- No application submitted
+
+### Blu Omega — Junior System Security Analyst
+- Live-state verification: **OPEN**
+- Work mode: **FULLY REMOTE**
+- Salary: $55,000–$65,000
+- Schedule: Tue–Sat, 3:30 PM–12:00 AM
+- Public Trust eligibility required
+- Required tools include Splunk + Microsoft Defender
+- Current supported portfolio does not yet document hands-on Splunk or Defender experience
+- Application routes checked: Indeed, Jobright, ClearanceJobs, Tsenta, Glassdoor/ZipRecruiter
+- Blockers: Cloudflare / account creation / CAPTCHA / resume upload / intermediary login
+- Application state: `QUALIFYING_REMOTE_ROLE / NOT_SUBMITTED / PLATFORM_GATE`
+- Fit note: remote/pay passes; tool and experience gaps remain material and must not be fabricated
+
+### Current Priority
+1. ATS Associate Cybersecurity Analyst — `SUBMITTED / EMPLOYER_RECEIVED / REVIEW_PENDING`
+2. Catalyte — remote-only deployment confirmation pending before applicant screening
+3. Blu Omega — live remote lead; application blocked by third-party platform gate and supported-tool gaps
+4. Continue searching for a second live remote-paid role with explicit certification/tuition reimbursement that can be submitted truthfully without paid access
