@@ -261,6 +261,26 @@ If the primary route blocks, route selection continues before Human Command is i
 
 ---
 
+## Revenue Priority Handshake
+
+Before routing discretionary work:
+
+`DOES THIS CREATE / ACCELERATE / PROTECT P1 REVENUE?`
+
+- YES → prioritize.
+- NO, but zero-cost and non-displacing → may remain staged/parallel.
+- NO and requires spend → defer until revenue unless Human Command explicitly reprioritizes.
+- Safety/legal/security/identity boundaries remain P0.
+
+## Three-Tier Handshake
+
+`DNA → LIFE → BRAIN`
+
+Every task identifies:
+- which inherited doctrine/experience supplies the DNA;
+- which operational organ performs the work;
+- which current Brain state/evidence controls execution.
+
 ## Operating Principle
 Strategy creates.
 Proof validates.
@@ -273,3 +293,5 @@ Audit protects.
 Tool Fabric accelerates.
 MIF-3 prevents manufactured status.
 Human Command remains final consequential authority.
+Revenue creation is the current number-one operational mission beneath P0 family/legal/security boundaries.
+Zero-spend applies to new discretionary tools until received/reconciled revenue exists.
