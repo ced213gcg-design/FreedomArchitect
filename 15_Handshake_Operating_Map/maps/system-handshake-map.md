@@ -27,6 +27,8 @@ Communicates with:
 - Job Engine
 - Application Engine
 - Recruiter Outreach Engine
+- MIF-3
+- Tool Fabric
 
 ---
 
@@ -37,12 +39,14 @@ Role:
 - portfolio display
 - technical validation
 - public evidence of execution
+- remote staging cabinet for specs, schemas, sanitized logs, hashes and provenance
 
 Communicates with:
 - Recruiters
 - Hiring Managers
 - LinkedIn
 - FreedomArchitect
+- Tool Fabric
 
 ---
 
@@ -70,11 +74,13 @@ Role:
 - mission-state authority
 - application pipeline host
 - execution logging
+- current resync bookmark host
 
 Communicates with:
 - all local systems
 - GitHub
 - Commander
+- Tool Fabric
 
 ---
 
@@ -85,6 +91,7 @@ Role:
 - opportunity ranking
 - lead generation
 - scoring and filtering
+- enforce 100% remote hard gate
 
 Communicates with:
 - Application Generator
@@ -131,6 +138,7 @@ Role:
 - catch generic phrasing
 - catch rendering failures
 - catch broken logic
+- catch evidence/status inflation
 - protect enterprise-level standard
 
 Communicates with:
@@ -139,6 +147,7 @@ Communicates with:
 ---
 
 ## External Intelligence / Agent Layer
+
 ### Claude
 Role:
 - long-form refinement
@@ -150,12 +159,105 @@ Role:
 - current-source research
 - fresh market data
 - current job intelligence
+- tool/vendor change discovery
 
 ### Sintra Agents
 Role:
 - repeated task support
 - automation routines
 - scheduled support actions
+
+---
+
+## Tool Fabric — Research / Knowledge
+
+### Consensus
+Role:
+- peer-reviewed paper discovery
+- academic evidence synthesis
+- literature cross-checking
+
+### NotebookLM / Gemini Notebook
+Role:
+- source-grounded study
+- certification/course synthesis
+- doctrine and research bundles
+- reports, mind maps, audio/video overviews, quizzes, decks
+
+### Perplexity
+Role:
+- current web intelligence and discovery
+- source expansion
+- current market/job/vendor research
+
+Boundary:
+- external tools provide candidate intelligence;
+- primary sources, current machine receipts, and MIF-3 control factual promotion.
+
+---
+
+## Tool Fabric — Visual / Presentation
+
+### Napkin AI
+Role:
+- diagrams
+- flowcharts
+- infographics
+- architecture visualization
+
+### Gamma AI
+Role:
+- presentations
+- documents
+- webpages
+- recruiter / client / curriculum packaging
+
+### Ideogram
+Role:
+- image generation
+- typography-forward creative assets
+- brand concepts
+
+Boundary:
+- visuals present evidence; visuals do not create operational truth.
+
+---
+
+## Tool Fabric — Voice / Audio / Creative Media
+
+### ElevenLabs
+Role:
+- narration
+- TTS
+- voice production
+- audio learning
+
+### Suno
+Role:
+- music / sound generation
+- creative audio/video support
+
+### Udio
+Role:
+- secondary music ideation / creative exploration
+
+### Tome
+Role:
+- logged historical interest
+- route only if current product availability is verified
+
+Boundary:
+- rights, consent, license/plan terms, and provenance must be checked before public/commercial release.
+
+---
+
+## Triple-Check Handshake
+
+Every routed task follows:
+
+`UNDERSTAND → EXHAUST LEGITIMATE ROUTES → PROVE COMPLETION`
+
+If the primary route blocks, route selection continues before Human Command is interrupted, except when a genuine identity/authentication/legal/payment/rights gate requires Human action.
 
 ---
 
@@ -168,3 +270,6 @@ Intelligence feeds.
 Conversion prepares.
 Outreach connects.
 Audit protects.
+Tool Fabric accelerates.
+MIF-3 prevents manufactured status.
+Human Command remains final consequential authority.
