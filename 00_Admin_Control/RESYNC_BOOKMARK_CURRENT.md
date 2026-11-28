@@ -1,0 +1,104 @@
+# UNC RESYNC BOOKMARK — CURRENT
+
+**Date:** 2026-11-28  
+**State:** DRAFT / REVIEW HOLD  
+**Authority:** Human Command  
+**Purpose:** One entry point for future UNC / CCC resynchronization before any material execution.
+
+## Bookmark command
+
+`UNC RESYNC CURRENT`
+
+When this phrase is used, load and reconcile the files below before material work.
+
+## Required load order
+
+1. `00_Admin_Control/MY_OG_CCC_BRAIN.md`
+2. `00_Admin_Control/CCC_Hard_Sync/2026-09-17_CCC_DOCTRINE_FAULT_MIF3_HARD_SYNC.md`
+3. `00_Admin_Control/LIL_CED/LIL_CED_ALPHA_CURRENT_v0.8.md`
+4. `MASTER_CONTROL.md`
+5. `15_Handshake_Operating_Map/maps/system-handshake-map.md`
+6. `11_Auto_Job_Finder/data/criteria.json`
+7. `00_Admin_Control/CCC_Hard_Sync/2026-11-28_UNC_TOOL_FABRIC_RESYNC_DRAFT.md`
+8. `00_Admin_Control/CCC_Hard_Sync/2026-11-28_FILING_CABINET_PLACEMENT_MAP.md`
+9. `00_Admin_Control/CCC_Hard_Sync/tool_fabric_registry_2026-11-28.json`
+
+## Human Command hard constraints currently active
+
+- Family-first / sovereignty-first economic design.
+- Employment lane is **100% remote / home-based from the start**.
+- Hybrid, onsite, relocation-required, campus-attendance-required, and regular-travel roles are disqualified unless Human Command changes the rule.
+- Paid-now opportunities and employer-/veteran-/workforce-funded certifications receive priority.
+- GitHub and public portfolio claims remain evidence-bound.
+- Logged interests remain logged interests until Human Command explicitly authorizes installation, promotion, account creation, execution, or Canon change.
+- Bug bounty work remains restricted to owned lab systems or explicitly authorized program scope.
+- Revenue is not promoted until received/reconciled evidence exists.
+- No AI/model/tool receives sovereignty over Human Command.
+
+## Triple-check execution process
+
+### 1 — UNDERSTAND
+Recognize the exact task, desired end state, authority, current state, dependencies, and completion evidence.
+
+### 2 — EXHAUST AVENUES
+Before reporting a block, check the highest legitimate alternate path available:
+
+`PRIMARY → OFFICIAL ALTERNATE → CONNECTOR/API → VERIFIED MIRROR/FORK/COPY → PACKAGE/RELEASE → LOCAL REPRODUCIBLE COPY → SUPPORTED MANUAL HANDOFF`
+
+A block normally triggers route change, not task abandonment.
+
+Authentication, legal acceptance, payment authorization, identity verification, CAPTCHA/MFA, private credentials, and third-party rights are not bypassed or fabricated. They become the minimum Human Command handoff, after which automation resumes.
+
+### 3 — PROVE COMPLETION
+Completion requires target-state evidence and a receipt.
+
+`DO != DID != DONE`
+
+No command exit, polished prose, model consensus, remembered state, or visual status indicator substitutes for target-state verification.
+
+## Harmonic operating doctrine
+
+CCC uses the 13 dimensions as an interconnected operational field:
+
+`D01 Identity → D02 Access → D03 Runtime → D04 Network → D05 Data → D06 Secrets → D07 Evidence → D08 SOC → D09 Performance → D10 Storage → D11 Application → D12 Revenue → D13 Continuity`
+
+MIT game theory / mechanism design supplies incentive and strategic analysis. Harmonic balance prevents optimizing one dimension by destabilizing another.
+
+Human-authored "above/below, push/pull, yin/yang, darkness/light" doctrine remains preserved as the philosophical framing. Engineering translation remains measurable and evidence-bound.
+
+## Current remote employment state snapshot
+
+- Remote-only Auto Job Finder criteria are present in GitHub.
+- Machinify Security Analyst (GRC), Remote-US: application submitted and confirmation received in Gmail on 2026-11-28.
+- CyberSheath Cyber Security Analyst I: application completed; Greenhouse email verification remains the final confirmation step.
+- Lakewood VET TEC 2.0 Cybersecurity: remote program information/intake submitted; A+, Network+, Security+ first-attempt exam coverage was identified. Final enrollment/funding requires user-held VA/identity information.
+- CyberSkills2Work: 100% online veteran pathways identified; account creation requires a human CAPTCHA/password step before applications can proceed.
+- Paid remote certification/employment search continues under Remote Paid Cyber Path Watch.
+
+## Bug-bounty logged interests
+
+Preserve exactly as Human Command supplied:
+
+`Sherlock · Nmap · Hydra · SQL map · zphisher · seeker · RouteSploit · Metasploit`
+
+These are interests/candidate capabilities. Logged interest does not itself authorize install, use, repo modification, or execution.
+
+## New creative / intelligence tool interests
+
+Preserve Human Command source wording:
+
+`Napkin AI · Gamma AI · Elven labs · Perplexity AI · Udio · Consencus · ideagram · Tome · Suno · NotebookLM`
+
+Normalized references for research/routing:
+- Elven labs → ElevenLabs
+- Consencus → Consensus
+- ideagram → Ideogram
+- NotebookLM → current Google product naming may appear as Gemini Notebook
+
+Normalization does not overwrite the original Human Command wording.
+
+## Stop condition for this resync
+
+This bookmark and its companion files are a **review package**. They may be logged on a branch/PR, but no Canon promotion, live account creation, tool installation, credential change, production publication, or lab deployment occurs from this package alone.
+
+Human Command reviews for omissions before promotion.
