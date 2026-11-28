@@ -83,6 +83,14 @@ Preserve exactly as Human Command supplied:
 
 These are interests/candidate capabilities. Logged interest does not itself authorize install, use, repo modification, or execution.
 
+
+## Prior GitHub mutation requiring interpretation
+
+- FreedomArchitect PR #15 / merge commit `d2ca563cb643c2f5766e5f3d7ce8795447e967f8` created a Bug Bounty Engine after the tool list was supplied.
+- Human Command later clarified that the supplied bug-bounty tools were **logged interests**, not authorization to correct, rewrite, install, or promote them.
+- Therefore the existing files from that merge are treated as **candidate/logged-interest material only** and create no installation or target-use authority.
+- No revert is executed in this resync because Human Command has not ordered a revert.
+
 ## New creative / intelligence tool interests
 
 Preserve Human Command source wording:
