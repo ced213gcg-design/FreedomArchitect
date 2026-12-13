@@ -1,3 +1,13 @@
+# FreedomArchitect | CCC-LIVE-CYBERVERSE
+
+FreedomArchitect is the **Lock & Key Cyber** project record for CCC workflow design, evidence routing, and versioned operational documentation. The original overview is preserved below as project history.
+
+**Start with:** [Cedrick’s profile](https://github.com/ced213gcg-design) · [Public defensive case studies](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [CCC SOC Lab](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio).
+
+Architecture and development records describe intent and prior work. They do not verify current uptime, a live Merlin deployment, client delivery, or earned revenue.
+
+---
+
 <!-- ========================= -->
 <!-- LOCK & KEY CYBER HEADER -->
 <!-- ========================= -->
